@@ -26,6 +26,8 @@ jobs:
           context: .
           file: Dockerfile.gh
           push: true
+          labels: |
+            org.opencontainers.image.source=https://github.com/5unfelix/naiwa-site
           tags: |
             ghcr.io/5unfelix/naiwa-site:latest
 
